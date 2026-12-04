@@ -1,0 +1,18 @@
+Copyright (c) 2026 Robert-Ștefan Gliga. All Rights Reserved.
+
+PROPRIETARY SOFTWARE LICENSE
+
+1. Ownership
+The source code, 3D assets, graphics, audio effects, game mechanics, and all related files in this repository ("Infi - Misiunea Infinitului") are the exclusive intellectual property of Robert-Ștefan Gliga.
+
+2. Restrictions
+No permission is granted to any person or entity to copy, modify, merge, publish, distribute, sublicense, sell, or host copies of this software or its source code, in whole or in part, without prior written permission from the copyright holder.
+
+3. Permitted Use
+Users are permitted solely to access and play the hosted web version of the game via its official URL for personal or educational use.
+
+---
+
+Copyright (c) 2026 Robert-Ștefan Gliga. Toate drepturile rezervate.
+
+Codul sursă, elementele grafice 3D, sunetele, mecanicile de joc și toate fișierele aferente din acest repository („Infi - Misiunea Infinitului”) reprezintă proprietatea intelectuală exclusivă a lui Robert-Ștefan Gliga. Este strict interzisă copierea, modificarea, redistribuirea, găzduirea pe alte servere sau utilizarea comercială a codului, integral sau parțial, fără acordul scris prealabil al autorului.
